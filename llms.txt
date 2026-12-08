@@ -46,6 +46,9 @@
 - [Piano moving service West Palm Beach](https://local-business-guides.github.io/safebound-moving-and-storage-west-palm-beach/piano-moving-service-west-palm-beach/): Piano moving service West Palm Beach can help protect your instrument during a move. Talk with Safebound about your plans and next steps today.
 - [Storage facility West Palm Beach](https://local-business-guides.github.io/safebound-moving-and-storage-west-palm-beach/storage-facility-west-palm-beach/): A Storage facility West Palm Beach customers can discuss with Safebound helps organize a move when belongings need a secure place. Call to plan your next step
 
+## Newsroom
+- [Safebound Adds Video and Audio Options for West Palm Beach Long-Distance Moves](https://local-business-guides.github.io/safebound-moving-and-storage-west-palm-beach/news/2026-12-08-safebound-adds-video-and-audio-options-for-west/): Safebound has released a West Palm Beach long-distance moving guide with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Long Distance Mover in West Palm Beach, Florida](https://local-business-guides.github.io/safebound-moving-and-storage-west-palm-beach/): Plan your next move with local support and moving, packing, and storage services in West Palm Beach. Call +1561-559-9019.
 - [About Safebound Moving & Storage](https://local-business-guides.github.io/safebound-moving-and-storage-west-palm-beach/about/): About Safebound Moving & Storage, West Palm Beach.
@@ -53,4 +56,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/safebound-moving-and-storage-west-palm-beach/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/safebound-moving-and-storage-west-palm-beach/news/rss.xml)
 - [Main resource site](https://safebound-west-palm-moving.localwebsites.chatgpt.site/shipping-service-west-palm-beach)
